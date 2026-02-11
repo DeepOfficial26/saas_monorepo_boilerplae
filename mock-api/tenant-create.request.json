@@ -1,0 +1,10 @@
+{
+  "tenantName": "Acme Global",
+  "tenantSlug": "acme",
+  "regionPolicy": "global",
+  "plan": "enterprise",
+  "adminEmail": "admin@acme.com",
+  "complianceProfile": ["soc2", "gdpr"],
+  "brandingTemplate": "enterprise-blue",
+  "features": ["dashboard", "billing", "reports", "analytics"]
+}

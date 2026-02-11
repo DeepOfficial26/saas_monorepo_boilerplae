@@ -1,0 +1,11 @@
+{
+  "tenantId": "tnt_01JY8A8Q7M0Q4M6K7Y6V1P8E1B",
+  "version": "2026.02.11.3",
+  "flags": {
+    "dashboard.new-kpi-layout": true,
+    "billing.usage-invoices": true,
+    "reports.self-serve-scheduler": true,
+    "admin.delegated-access": false,
+    "analytics.nlq-beta": false
+  }
+}

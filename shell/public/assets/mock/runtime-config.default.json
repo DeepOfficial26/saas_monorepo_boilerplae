@@ -1,0 +1,45 @@
+{
+  "tenantId": "tnt_01JY8A8Q7M0Q4M6K7Y6V1P8E1B",
+  "tenantSlug": "acme",
+  "region": "eu-central-1",
+  "env": "prod",
+  "themeVersion": "2026.02.11",
+  "featuresVersion": "2026.02.11.3",
+  "mfe": {
+    "dashboard": {
+      "url": "http://localhost:4201/mf-manifest.json",
+      "version": "2.3.1",
+      "sri": "sha384-AAA",
+      "enabled": true,
+      "timeoutMs": 3500
+    },
+    "billing": {
+      "url": "http://localhost:4202/mf-manifest.json",
+      "version": "1.14.3",
+      "sri": "sha384-BBB",
+      "enabled": true,
+      "timeoutMs": 3500
+    },
+    "reports": {
+      "url": "http://localhost:4203/mf-manifest.json",
+      "version": "3.2.0",
+      "sri": "sha384-CCC",
+      "enabled": true,
+      "timeoutMs": 4000
+    },
+    "admin": {
+      "url": "http://localhost:4204/mf-manifest.json",
+      "version": "1.9.5",
+      "sri": "sha384-DDD",
+      "enabled": true,
+      "timeoutMs": 3000
+    },
+    "analytics": {
+      "url": "http://localhost:4205/mf-manifest.json",
+      "version": "2.1.0",
+      "sri": "sha384-EEE",
+      "enabled": true,
+      "timeoutMs": 5000
+    }
+  }
+}

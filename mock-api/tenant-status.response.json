@@ -1,0 +1,9 @@
+{
+  "trackingId": "onb_01JY8A9N1VHKW2V2Q3XQW4RD2A",
+  "tenantId": "tnt_01JY8A8Q7M0Q4M6K7Y6V1P8E1B",
+  "status": "ready",
+  "subdomain": "acme.app.example.com",
+  "region": "eu-central-1",
+  "runtimeConfigUrl": "https://config.example.com/runtime/tnt_01JY8A8Q7M0Q4M6K7Y6V1P8E1B",
+  "issuedAt": "2026-02-11T10:42:12Z"
+}

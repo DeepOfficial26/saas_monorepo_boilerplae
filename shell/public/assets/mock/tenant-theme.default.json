@@ -1,0 +1,28 @@
+{
+  "tenantId": "tnt_01JY8A8Q7M0Q4M6K7Y6V1P8E1B",
+  "version": "2026.02.11",
+  "mode": "auto",
+  "branding": {
+    "name": "Acme Global",
+    "logos": {
+      "light": "https://dummyimage.com/80x80/1e40af/ffffff.png&text=A",
+      "dark": "https://dummyimage.com/80x80/111827/e5e7eb.png&text=A",
+      "icon": "https://dummyimage.com/32x32/1e40af/ffffff.png&text=A"
+    }
+  },
+  "tokens": {
+    "color.primary": "#1E40AF",
+    "surface.card": "#FFFFFF",
+    "text.primary": "#111827",
+    "font.family": "Inter, 'Segoe UI', sans-serif"
+  },
+  "layout": {
+    "variant": "sidebar-collapsible",
+    "density": "compact"
+  },
+  "componentOverrides": {
+    "card.padding": "14px"
+  },
+  "customCss": ".platform-content { background: #f8fafc; min-height: calc(100vh - 120px); }",
+  "cacheTtlSeconds": 900
+}
